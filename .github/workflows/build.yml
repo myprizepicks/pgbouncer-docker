@@ -4,6 +4,10 @@ run-name: ${{ github.actor }} - requested build
 on:
   workflow_dispatch:
 
+permissions:
+  contents: read
+  packages: write
+
 env:
   DOCKERFILE_LOCATION: ./Dockerfile
   GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}   # https://docs.github.com/en/actions/security-guides/automatic-token-authentication
